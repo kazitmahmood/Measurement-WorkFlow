@@ -1,0 +1,43 @@
+# .NET / WPF build output
+**/bin/
+**/obj/
+**/publish/
+**/publish-single/
+**/.vs/
+**/*.user
+**/*.suo
+
+# Node / frontend build output
+**/node_modules/
+**/dist/
+ProductShowcase/.edge-profile/
+
+# Lab data and generated experiment outputs
+Data/
+**/Data/
+**/Polytec_Data/
+**/*.mat
+**/*.fig
+**/*.mp4
+**/*.avi
+**/*.csv
+**/*.xlsx
+
+# Logs and temporary files
+**/*.log
+**/*.tmp
+**/*.cache
+**/~$*
+
+# Secrets and local environment files
+**/CloudRelay-Secrets.txt
+**/*Secrets.txt
+**/*secrets.txt
+**/.env
+**/.env.*
+**/*.secret
+
+# Archives generated for transfer
+*.zip
+*.7z
+*.rar
